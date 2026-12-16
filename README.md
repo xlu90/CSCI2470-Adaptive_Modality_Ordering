@@ -1,2 +1,8 @@
-# CSCI2470-Adaptive_Modality_Ordering
-Final project for Brown CSCI 2470
+# Adaptive Modality Ordering for Multimodal Reasoning
+Final project for CSCI 2470, Fall 2026.
+## Team Members
+Xiaoyi Lu
+Yitian Liu
+Lihao Xu
+Noah Finkelstein
+## GitHub Repository
